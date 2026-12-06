@@ -43,6 +43,7 @@ I'm a type of person who enjoys watching reels and playing games. I also like sp
 |  Midterm | Midterm Programming Activities | Java |
 |[Midterm Task 1📄 View My Midterm Lab Task 1 (PDF)](https://github.com/TheGoatJc/super-max-verstappen.com/tree/main/Lab%20Exercise/Midterms/Labtask1)|
 |[Midterm Task 2📄 View My Midterm Lab Task 2 (PDF)](https://github.com/TheGoatJc/super-max-verstappen.com/tree/main/Lab%20Exercise/Midterms/LabTask2)|
+|[Midterm Task 3📄 View My Midterm Lab Task 3 (PDF)]
 ---
 
 
